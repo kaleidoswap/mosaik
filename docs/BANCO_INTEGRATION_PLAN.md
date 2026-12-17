@@ -75,8 +75,8 @@ No turnkey compose exists. We assemble it from published images + a build of
 
 ## `banco-proxy` (new TS microservice)
 
-Mirror what `ark-proxy` does for the SDK. Live at
-`/Users/walter/Lavoro/Kaleidoswap/banco-proxy/` (new repo, not in mosaik).
+Mirror what `ark-proxy` does for the SDK. It lives in
+its own `banco-proxy` repository, not in mosaik.
 
 Endpoints, all JWT-authed like ark-proxy:
 

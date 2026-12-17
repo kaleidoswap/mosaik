@@ -1,9 +1,9 @@
 name: Signet preview checks
 on:
   pull_request:
-    branches: [codex/mosaik-signet-preview]
+    branches: [codex/mosaik-beta-maker-reputation]
   push:
-    branches: [codex/mosaik-signet-preview]
+    branches: [codex/mosaik-beta-maker-reputation]
   workflow_dispatch:
 permissions:
   contents: read
