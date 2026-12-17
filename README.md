@@ -10,9 +10,16 @@ The web app includes Trade, Activity, Wallet, a first-trade guide and Labs,
 using Kaleido UI components and design tokens. Covenant trading is disabled
 by default and does not require a backend for the RGB market.
 
-See [the private preview runbook](webapp/deploy/SIGNET-PREVIEW.md) for checks,
-Cloudflare Access requirements and deployment. This branch does not open a
-public beta or distribute desktop installers.
+To check and build the web app (Node 22.12 or later):
+
+```sh
+cd webapp
+npm ci
+npm test
+npm run build -- --mode signet
+```
+
+The output in `webapp/dist` is static. All signing stays in the extension.
 
 ## Covenant / Tessera research (Labs)
 
